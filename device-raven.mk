@@ -119,9 +119,6 @@ PRODUCT_COPY_FILES += \
 	frameworks/native/data/etc/android.hardware.se.omapi.ese.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.se.omapi.ese.xml \
 	frameworks/native/data/etc/android.hardware.se.omapi.uicc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.se.omapi.uicc.xml
 
-DEVICE_MANIFEST_FILE += \
-	device/google/raviole/nfc/manifest_se.xml
-
 ACTUATOR_MODEL := luxshare_ict_081545
 
 # PowerStats HAL
